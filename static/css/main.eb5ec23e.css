@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;@layer base{body{@apply bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 min-h-screen}}@layer components{.btn-primary,.btn-secondary,.glass-card,.glass-input,.stat-card{@apply glass-card p-6 hover:scale-105 transition-transform duration-300}}
+/*# sourceMappingURL=main.eb5ec23e.css.map*/
